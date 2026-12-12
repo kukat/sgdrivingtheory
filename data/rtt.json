@@ -2,7 +2,7 @@
   "version": 1,
   "id": "rtt",
   "title": "Riding Theory Test",
-  "contentHash": "a2bcc21ad0a14341a3d3a7f79dfb242fa7c85089bd4e5761dea22f7f34f0edec",
+  "contentHash": "4653fcfcbe3888c8dbe0314368279074b95331ce0d0305f602370011847c4f68",
   "sections": [
     {
       "id": "685e4a80deb0de5628fd241d",
@@ -1590,7 +1590,7 @@
       "questions": [
         {
           "id": "67318011edb5f0662805f0d8",
-          "question": "The 'Two-second Rule' is a sufficient distance between your vehicle and the car in front when road condition is",
+          "question": "The 'Three-second Rule' is a sufficient distance between your vehicle and the car in front when road condition is",
           "options": [
             "A) Wet.",
             "B) Good.",
