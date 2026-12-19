@@ -2,13 +2,23 @@
   "version": 1,
   "id": "btt",
   "title": "Basic Theory Test",
-  "contentHash": "b200c498687fdb6eba580db4a706c9c7a8082adbbb8bbb813b8b116e9bc6f47c",
+  "contentHash": "3406a378e75b82d52b82acba06d929ef8eed6fedd580f25bb8b6ab10814c817e",
   "sections": [
     {
       "id": "685e03609b4886a57939e113",
       "title": "Blind Spots / Road Safety / BTT-General",
       "formId": "67f47c45ac6e19d269e76c66",
       "questions": [
+        {
+          "id": "67318011edb5f0662805f0d8",
+          "question": "To check 'blind spot' when driving, you must",
+          "options": [
+            "A) Turn your head and look over your shoulder.",
+            "B) Turn your head and look into the wing mirrors .",
+            "C) Turn your head and look into the rear-view mirror."
+          ],
+          "answer": "A) Turn your head and look over your shoulder."
+        },
         {
           "id": "67318f8c27aeb3ce5c571ecd",
           "question": "Before changing lanes, you should check your blind spots by",
@@ -1263,7 +1273,7 @@
         },
         {
           "id": "67d0f0bee6c56d64f155257b",
-          "question": "The 'Two-second Rule' is a sufficient distance between your vehicle and the car in front when road condition is",
+          "question": "The 'Three-second Rule' is a sufficient distance between your vehicle and the car in front when road condition is",
           "options": [
             "A) Wet.",
             "B) Good.",
